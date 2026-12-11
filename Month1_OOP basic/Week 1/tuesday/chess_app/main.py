@@ -6,7 +6,7 @@ Kịch bản chạy thử và kiểm thử bằng `assert` cho package `chess_ap
 - Đóng gói (`_non_public`) & Chú thích kiểu đầy đủ (Type hints).
 
 Cách chạy:
-- Từ thư mục `Tuesday/`: `python -m chess_app.main`
+- Từ thư mục `tuesday/`: `python -m chess_app.main`
 - Hoặc chạy trực tiếp: `python chess_app/main.py`
 """
 

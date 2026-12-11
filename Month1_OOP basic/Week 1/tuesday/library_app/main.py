@@ -4,7 +4,7 @@ Kịch bản kiểm thử sự hợp tác giữa các đối tượng `Book` và
 được nhập (import) từ các mô-đun riêng biệt trong package `library_app`.
 
 Cách chạy:
-- Từ thư mục `Tuesday/`: `python -m library_app.main`
+- Từ thư mục `tuesday/`: `python -m library_app.main`
 - Hoặc chạy trực tiếp: `python library_app/main.py`
 """
 
