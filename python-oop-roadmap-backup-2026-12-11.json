@@ -1,0 +1,26 @@
+{
+  "theme": "light",
+  "startDate": "2026-12-07",
+  "targetHours": 13,
+  "completedExercises": {
+    "w1-d1-e0": true,
+    "w1-d1-e1": true,
+    "w1-d2-e0": true,
+    "w1-d2-e1": true,
+    "w1-d3-e0": true,
+    "w1-d3-e1": true,
+    "w1-d4-e0": true,
+    "w1-d4-e1": true,
+    "w1-d5-e0": true,
+    "w1-d5-e1": true
+  },
+  "completedSummaries": {},
+  "completedReviews": {},
+  "completedMilestones": {},
+  "dayNotes": {},
+  "customDays": {},
+  "bookLinks": {},
+  "openWeeks": {
+    "1": true
+  }
+}
