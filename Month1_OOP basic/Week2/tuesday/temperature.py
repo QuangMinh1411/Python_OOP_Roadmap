@@ -14,7 +14,7 @@ class Temperature:
 
     _ABSOLUTE_ZERO_C: float = -273.15
 
-    def __init__(self, celsius: float = 0.0) -> None:
+    def __init__(self, celsius: float|int = 0.0) -> None:
         self.celsius = celsius
 
     @property
