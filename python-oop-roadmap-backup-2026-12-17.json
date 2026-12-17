@@ -1,0 +1,53 @@
+{
+  "theme": "light",
+  "startDate": "2026-12-07",
+  "targetHours": 13,
+  "completedExercises": {
+    "w1-d1-e0": true,
+    "w1-d1-e1": true,
+    "w1-d2-e0": true,
+    "w1-d2-e1": true,
+    "w1-d3-e0": true,
+    "w1-d3-e1": true,
+    "w1-d4-e0": true,
+    "w1-d4-e1": true,
+    "w1-d5-e0": true,
+    "w1-d5-e1": true,
+    "w1-d6-e0": true,
+    "w1-d6-e1": true,
+    "w2-d1-e0": true,
+    "w2-d1-e1": true,
+    "w2-d2-e0": true,
+    "w2-d2-e1": true,
+    "w2-d3-e0": true,
+    "w2-d3-e1": true,
+    "w2-d4-e0": true,
+    "w2-d4-e1": true,
+    "w2-d5-e0": true,
+    "w2-d5-e1": true,
+    "w2-d6-e0": true,
+    "w2-d6-e1": true
+  },
+  "completedSummaries": {
+    "w1-s0": true,
+    "w1-s1": true,
+    "w1-s2": true,
+    "w2-s0": true,
+    "w2-s1": true,
+    "w2-s2": true
+  },
+  "completedReviews": {
+    "w1-r0": true,
+    "w1-r1": true,
+    "w2-r0": true,
+    "w2-r1": true
+  },
+  "completedMilestones": {},
+  "dayNotes": {},
+  "customDays": {},
+  "bookLinks": {},
+  "openWeeks": {
+    "1": true,
+    "2": true
+  }
+}
