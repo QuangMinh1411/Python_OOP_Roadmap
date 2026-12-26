@@ -46,13 +46,18 @@
     "w1-s2": true,
     "w2-s0": true,
     "w2-s1": true,
-    "w2-s2": true
+    "w2-s2": true,
+    "w3-s0": true,
+    "w3-s1": true,
+    "w3-s2": true
   },
   "completedReviews": {
     "w1-r0": true,
     "w1-r1": true,
     "w2-r0": true,
-    "w2-r1": true
+    "w2-r1": true,
+    "w3-r0": true,
+    "w3-r1": true
   },
   "completedMilestones": {},
   "dayNotes": {},
@@ -61,6 +66,7 @@
   "openWeeks": {
     "1": true,
     "2": true,
-    "3": true
+    "3": true,
+    "4": true
   }
 }
