@@ -78,6 +78,8 @@ Sau khi hoàn thành Chương 3, sinh viên cần nắm vững:
 
 * **Thuật toán C3 Linearization:** Là thuật toán đứng sau **MRO** trong Python (có thể xem bằng `ClassName.__mro__` hoặc `ClassName.mro()`).
 
+  Thực hành: [Kiểm tra MRO và thứ tự gọi cho 3 đồ thị kế thừa](thursday/inheritance_for_better_or_for_worse_mro.md#11-thực-hành-kiểm-tra-mro-cho-3-đồ-thị-kế-thừa-phức-tạp), kèm [script chạy và tự đối chiếu kết quả](thursday/mro_examples.py).
+
 ## 3. Giải thích nguyên lý hoạt động từng bước
 
 ### 3.1. Cơ chế tra cứu biến lớp qua `self` (Nội dung giáo trình - Trước Mục 3.2.1)
