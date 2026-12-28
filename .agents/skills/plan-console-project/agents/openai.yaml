@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan Console Project"
+  short_description: "Lập kế hoạch cho Java Console và Python Console"
+  default_prompt: "Dùng $plan-console-project ở chế độ Standard để phân tích đề bài, vẽ sơ đồ Mermaid, chia task và thiết kế test case trước khi viết code."
