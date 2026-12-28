@@ -1,0 +1,584 @@
+{
+    "schema_version":  2,
+    "diagram_type":  "workflow",
+    "meta":  {
+                 "title":  "Estate — luồng chạy chương trình",
+                 "locale":  "en",
+                 "output":  "Month1_OOP basic/Week3/project/estate/.archify/workflow-estate-20261228-090408/estate-workflow.html",
+                 "quality_profile":  "showcase",
+                 "repository":  {
+                                    "url":  "https://github.com/QuangMinh1411/Python_OOP_Roadmap",
+                                    "revision":  "b46cf00733340c8dc912050ace611fa7201a1019"
+                                },
+                 "legend":  {
+                                "entries":  {
+                                                "backend":  {
+                                                                "label":  "Xử lý Python"
+                                                            },
+                                                "frontend":  {
+                                                                 "label":  "Kết quả console"
+                                                             },
+                                                "security":  {
+                                                                 "label":  "ValueError"
+                                                             }
+                                            }
+                            }
+             },
+    "lanes":  [
+                  {
+                      "id":  "init",
+                      "label":  "Khởi tạo \u0026 đăng ký"
+                  },
+                  {
+                      "id":  "demo",
+                      "label":  "Giao dịch mẫu"
+                  },
+                  {
+                      "id":  "result",
+                      "label":  "Kết quả"
+                  },
+                  {
+                      "id":  "EX",
+                      "label":  "Dừng khi gặp lỗi",
+                      "variant":  "exception"
+                  }
+              ],
+    "mainPath":  [
+                     "boot",
+                     "create",
+                     "register",
+                     "before",
+                     "rent",
+                     "sell",
+                     "endLease",
+                     "result"
+                 ],
+    "nodes":  [
+                  {
+                      "id":  "boot",
+                      "lane":  "init",
+                      "col":  0,
+                      "type":  "backend",
+                      "label":  "Chạy main()",
+                      "sublabel":  "Tạo PropertyRegistry",
+                      "icon":  "start",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  151,
+                                          "end_line":  154
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  184,
+                                          "end_line":  185
+                                      }
+                                  ],
+                      "width":  160
+                  },
+                  {
+                      "id":  "create",
+                      "lane":  "init",
+                      "col":  1,
+                      "type":  "backend",
+                      "label":  "Tạo nhà \u0026 căn hộ",
+                      "sublabel":  "N01 · CH01",
+                      "icon":  "tool",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  33,
+                                          "end_line":  42
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  113,
+                                          "end_line":  129
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  153,
+                                          "end_line":  154
+                                      }
+                                  ],
+                      "detail":  "Kiểm tra mã, địa chỉ khác rỗng; diện tích là int hoặc float dương hữu hạn; số tầng và tầng là int dương. Ban đầu giao dịch là None.",
+                      "width":  160
+                  },
+                  {
+                      "id":  "register",
+                      "lane":  "init",
+                      "col":  2,
+                      "type":  "backend",
+                      "label":  "Đăng ký tài sản",
+                      "sublabel":  "registry.add()",
+                      "icon":  "edit",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  139,
+                                          "end_line":  142
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  155,
+                                          "end_line":  156
+                                      }
+                                  ],
+                      "detail":  "Mã chưa tồn tại thì thêm tài sản vào từ điển trong bộ nhớ.",
+                      "width":  160
+                  },
+                  {
+                      "id":  "before",
+                      "lane":  "init",
+                      "col":  3,
+                      "type":  "backend",
+                      "label":  "In danh sách trống",
+                      "sublabel":  "N01 và CH01",
+                      "icon":  "filter",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  147,
+                                          "end_line":  148
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  158,
+                                          "end_line":  160
+                                      }
+                                  ],
+                      "width":  160
+                  },
+                  {
+                      "id":  "rent",
+                      "lane":  "demo",
+                      "col":  3,
+                      "type":  "backend",
+                      "label":  "Cho thuê nhà N01",
+                      "sublabel":  "Lan · 12 triệu × 6 tháng",
+                      "icon":  "calendar",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  79,
+                                          "end_line":  88
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  162,
+                                          "end_line":  166
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  61,
+                                          "end_line":  64
+                                      }
+                                  ],
+                      "detail":  "Dữ liệu hợp lệ và nhà còn trống: ghi Lease, trả hợp đồng, in trạng thái Đang cho thuê và tổng tiền 72 triệu VND.",
+                      "href":  "transaction-workflow.html",
+                      "width":  160
+                  },
+                  {
+                      "id":  "sell",
+                      "lane":  "demo",
+                      "col":  4,
+                      "type":  "backend",
+                      "label":  "Bán căn hộ CH01",
+                      "sublabel":  "Minh · 2,5 tỷ VND",
+                      "icon":  "briefcase",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  105,
+                                          "end_line":  110
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  168,
+                                          "end_line":  172
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  61,
+                                          "end_line":  64
+                                      }
+                                  ],
+                      "detail":  "Dữ liệu hợp lệ và căn hộ còn trống: ghi Sale, trả giao dịch và in trạng thái Đã bán.",
+                      "href":  "transaction-workflow.html",
+                      "width":  160
+                  },
+                  {
+                      "id":  "endLease",
+                      "lane":  "demo",
+                      "col":  5,
+                      "type":  "backend",
+                      "label":  "Kết thúc thuê N01",
+                      "sublabel":  "end_lease(): cần có Lease",
+                      "icon":  "sync",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  90,
+                                          "end_line":  93
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  174,
+                                          "end_line":  174
+                                      }
+                                  ],
+                      "detail":  "Chỉ khi giao dịch hiện tại là Lease mới xóa giao dịch về None. Không có bộ hẹn giờ tự kết thúc hợp đồng.",
+                      "width":  160
+                  },
+                  {
+                      "id":  "result",
+                      "lane":  "result",
+                      "col":  5,
+                      "type":  "frontend",
+                      "label":  "In kết quả \u0026 kết thúc",
+                      "sublabel":  "Còn trống: N01 · In MRO",
+                      "icon":  "terminal",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  174,
+                                          "end_line":  181
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  147,
+                                          "end_line":  148
+                                      }
+                                  ],
+                      "detail":  "CH01 vẫn Đã bán và không nằm trong danh sách còn trống. In chuỗi MRO của House và Apartment.",
+                      "width":  160
+                  },
+                  {
+                      "id":  "invalid",
+                      "lane":  "EX",
+                      "col":  1,
+                      "type":  "security",
+                      "label":  "Dữ liệu tài sản sai",
+                      "sublabel":  "ValueError · Dừng chạy",
+                      "icon":  "failure",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  35,
+                                          "end_line":  38
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  7,
+                                          "end_line":  9
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  117,
+                                          "end_line":  129
+                                      }
+                                  ],
+                      "detail":  "Các nhánh lỗi diễn tả điều kiện từ chối trong phương thức. main không bắt các ngoại lệ này.",
+                      "width":  160
+                  },
+                  {
+                      "id":  "duplicate",
+                      "lane":  "EX",
+                      "col":  2,
+                      "type":  "security",
+                      "label":  "Mã đã tồn tại",
+                      "sublabel":  "ValueError · Không ghi đè",
+                      "icon":  "lock",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  139,
+                                          "end_line":  142
+                                      }
+                                  ],
+                      "width":  160
+                  },
+                  {
+                      "id":  "rentError",
+                      "lane":  "EX",
+                      "col":  3,
+                      "type":  "security",
+                      "label":  "Từ chối cho thuê",
+                      "sublabel":  "Dữ liệu sai / không trống",
+                      "icon":  "failure",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  79,
+                                          "end_line":  87
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  7,
+                                          "end_line":  9
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  61,
+                                          "end_line":  64
+                                      }
+                                  ],
+                      "detail":  "Ném ValueError trước khi thay đổi giao dịch của tài sản.",
+                      "width":  160
+                  },
+                  {
+                      "id":  "sellError",
+                      "lane":  "EX",
+                      "col":  4,
+                      "type":  "security",
+                      "label":  "Từ chối bán",
+                      "sublabel":  "Dữ liệu sai / không trống",
+                      "icon":  "failure",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  105,
+                                          "end_line":  109
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  7,
+                                          "end_line":  9
+                                      },
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  61,
+                                          "end_line":  64
+                                      }
+                                  ],
+                      "detail":  "Ném ValueError trước khi thay đổi giao dịch của tài sản.",
+                      "width":  160
+                  },
+                  {
+                      "id":  "leaseError",
+                      "lane":  "EX",
+                      "col":  5,
+                      "type":  "security",
+                      "label":  "Không có Lease",
+                      "sublabel":  "ValueError · Giữ giao dịch",
+                      "icon":  "stop",
+                      "sources":  [
+                                      {
+                                          "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                          "line":  90,
+                                          "end_line":  93
+                                      }
+                                  ],
+                      "width":  160
+                  }
+              ],
+    "edges":  [
+                  {
+                      "from":  "boot",
+                      "to":  "create",
+                      "label":  "Khởi tạo mẫu",
+                      "citations":  [
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  152,
+                                            "end_line":  154
+                                        }
+                                    ],
+                      "variant":  "emphasis"
+                  },
+                  {
+                      "from":  "create",
+                      "to":  "register",
+                      "label":  "Dữ liệu hợp lệ",
+                      "citations":  [
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  153,
+                                            "end_line":  156
+                                        }
+                                    ],
+                      "variant":  "emphasis"
+                  },
+                  {
+                      "from":  "register",
+                      "to":  "before",
+                      "label":  "Mã chưa tồn tại",
+                      "citations":  [
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  139,
+                                            "end_line":  142
+                                        },
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  155,
+                                            "end_line":  160
+                                        }
+                                    ],
+                      "variant":  "emphasis"
+                  },
+                  {
+                      "from":  "before",
+                      "to":  "rent",
+                      "label":  "Sau khi liệt kê",
+                      "citations":  [
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  158,
+                                            "end_line":  162
+                                        }
+                                    ],
+                      "variant":  "emphasis"
+                  },
+                  {
+                      "from":  "rent",
+                      "to":  "sell",
+                      "label":  "Đã thuê \u0026 in",
+                      "citations":  [
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  162,
+                                            "end_line":  168
+                                        }
+                                    ],
+                      "variant":  "emphasis"
+                  },
+                  {
+                      "from":  "sell",
+                      "to":  "endLease",
+                      "label":  "Đã bán \u0026 in",
+                      "citations":  [
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  168,
+                                            "end_line":  174
+                                        }
+                                    ],
+                      "variant":  "emphasis"
+                  },
+                  {
+                      "from":  "endLease",
+                      "to":  "result",
+                      "label":  "Có Lease → đặt None",
+                      "citations":  [
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  90,
+                                            "end_line":  93
+                                        },
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  174,
+                                            "end_line":  181
+                                        }
+                                    ],
+                      "variant":  "emphasis"
+                  },
+                  {
+                      "from":  "create",
+                      "to":  "invalid",
+                      "label":  "Vi phạm kiểm tra đầu vào",
+                      "citations":  [
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  35,
+                                            "end_line":  38
+                                        },
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  117,
+                                            "end_line":  129
+                                        },
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  7,
+                                            "end_line":  9
+                                        }
+                                    ],
+                      "role":  "error",
+                      "variant":  "security"
+                  },
+                  {
+                      "from":  "register",
+                      "to":  "duplicate",
+                      "label":  "Trùng property_id",
+                      "citations":  [
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  139,
+                                            "end_line":  141
+                                        }
+                                    ],
+                      "role":  "error",
+                      "variant":  "security"
+                  },
+                  {
+                      "from":  "rent",
+                      "to":  "rentError",
+                      "label":  "Dữ liệu sai / không trống",
+                      "citations":  [
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  79,
+                                            "end_line":  87
+                                        },
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  61,
+                                            "end_line":  63
+                                        }
+                                    ],
+                      "role":  "error",
+                      "variant":  "security"
+                  },
+                  {
+                      "from":  "sell",
+                      "to":  "sellError",
+                      "label":  "Dữ liệu sai / không trống",
+                      "citations":  [
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  105,
+                                            "end_line":  109
+                                        },
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  61,
+                                            "end_line":  63
+                                        }
+                                    ],
+                      "role":  "error",
+                      "variant":  "security"
+                  },
+                  {
+                      "from":  "endLease",
+                      "to":  "leaseError",
+                      "label":  "Giao dịch không là Lease",
+                      "citations":  [
+                                        {
+                                            "path":  "Month1_OOP basic/Week3/project/estate/real_estate.py",
+                                            "line":  90,
+                                            "end_line":  92
+                                        }
+                                    ],
+                      "role":  "error",
+                      "variant":  "security"
+                  }
+              ],
+    "cards":  [
+                  {
+                      "dot":  "cyan",
+                      "title":  "Luồng demo cố định",
+                      "items":  [
+                                    "main() dùng dữ liệu mẫu, không có menu nhập liệu. Các nhánh lỗi là điều kiện của phương thức; dữ liệu mẫu chạy theo luồng thành công."
+                                ]
+                  },
+                  {
+                      "dot":  "emerald",
+                      "title":  "Dữ liệu trong bộ nhớ",
+                      "items":  [
+                                    "Registry giữ tham chiếu đến tài sản, không lưu ra file hay cơ sở dữ liệu. find(mã) trả tài sản hoặc None; tài sản đã bán vẫn còn trong registry."
+                                ]
+                  }
+              ]
+}

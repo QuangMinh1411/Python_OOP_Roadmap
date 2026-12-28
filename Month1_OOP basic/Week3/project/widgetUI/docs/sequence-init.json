@@ -1,0 +1,499 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "Widget UI · Khởi tạo theo MRO",
+    "output": "sequence-init.html",
+    "locale": "en",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/QuangMinh1411/Python_OOP_Roadmap",
+      "revision": "b46cf00733340c8dc912050ace611fa7201a1019"
+    }
+  },
+  "participants": [
+    {
+      "id": "main",
+      "label": "main()",
+      "type": "frontend",
+      "sublabel": "Chương trình",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 81,
+          "end_line": 97
+        }
+      ]
+    },
+    {
+      "id": "win",
+      "label": "Window",
+      "type": "frontend",
+      "sublabel": "Cửa sổ",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 76,
+          "end_line": 78
+        }
+      ]
+    },
+    {
+      "id": "btn",
+      "label": "Button",
+      "type": "frontend",
+      "sublabel": "Nút nhấn",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 71,
+          "end_line": 73
+        }
+      ]
+    },
+    {
+      "id": "size",
+      "label": "ResizableMixin",
+      "type": "backend",
+      "sublabel": "Kích thước",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 46,
+          "end_line": 68
+        }
+      ]
+    },
+    {
+      "id": "click",
+      "label": "ClickableMixin",
+      "type": "backend",
+      "sublabel": "Trạng thái nút",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 19,
+          "end_line": 43
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "label": "Widget",
+      "type": "backend",
+      "sublabel": "Tên hiển thị",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 6,
+          "end_line": 16
+        }
+      ]
+    },
+    {
+      "id": "obj",
+      "label": "object",
+      "type": "external",
+      "sublabel": "Cuối MRO",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 9,
+          "end_line": 10
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 96,
+          "end_line": 97
+        }
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "label": "01 · Window",
+      "from": 154,
+      "to": 478
+    },
+    {
+      "label": "02 · Button",
+      "from": 490,
+      "to": 770
+    }
+  ],
+  "messages": [
+    {
+      "id": "step1",
+      "from": "main",
+      "to": "win",
+      "label": "Window(\"Soạn thảo\")",
+      "y": 192,
+      "variant": "default",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 82
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 76,
+          "end_line": 78
+        }
+      ]
+    },
+    {
+      "id": "step2",
+      "from": "win",
+      "to": "size",
+      "label": "super().__init__(…)",
+      "y": 224,
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 76,
+          "end_line": 78
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 49,
+          "end_line": 51
+        }
+      ]
+    },
+    {
+      "id": "step3",
+      "from": "size",
+      "to": "base",
+      "label": "super().__init__(**kwargs)",
+      "y": 256,
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 49,
+          "end_line": 51
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 9,
+          "end_line": 13
+        }
+      ]
+    },
+    {
+      "id": "step4",
+      "from": "base",
+      "to": "obj",
+      "label": "super().__init__()",
+      "y": 288,
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 10
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 76
+        }
+      ]
+    },
+    {
+      "id": "step5",
+      "from": "obj",
+      "to": "base",
+      "label": "None",
+      "y": 320,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "id": "step6",
+      "from": "base",
+      "to": "size",
+      "label": "Đã lưu tên Soạn thảo",
+      "y": 352,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 11,
+          "end_line": 13
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 50
+        }
+      ],
+      "note": "Mixin gọi self.resize(800, 600)."
+    },
+    {
+      "id": "step7",
+      "from": "size",
+      "to": "win",
+      "label": "Đã đặt 800 × 600 px",
+      "y": 428,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 51
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 61,
+          "end_line": 65
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 77,
+          "end_line": 78
+        }
+      ]
+    },
+    {
+      "id": "step8",
+      "from": "win",
+      "to": "main",
+      "label": "window",
+      "y": 460,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 82
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 76,
+          "end_line": 78
+        }
+      ]
+    },
+    {
+      "id": "step9",
+      "from": "main",
+      "to": "btn",
+      "label": "Button(\"Phóng to\", on_click=enlarge)",
+      "y": 528,
+      "variant": "default",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 87
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 71,
+          "end_line": 73
+        }
+      ]
+    },
+    {
+      "id": "step10",
+      "from": "btn",
+      "to": "click",
+      "label": "super().__init__(…)",
+      "y": 560,
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 71,
+          "end_line": 73
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 22,
+          "end_line": 27
+        }
+      ]
+    },
+    {
+      "id": "step11",
+      "from": "click",
+      "to": "base",
+      "label": "super().__init__(**kwargs)",
+      "y": 592,
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 22,
+          "end_line": 25
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 9,
+          "end_line": 13
+        }
+      ]
+    },
+    {
+      "id": "step12",
+      "from": "base",
+      "to": "obj",
+      "label": "super().__init__()",
+      "y": 624,
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 10
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 71
+        }
+      ]
+    },
+    {
+      "id": "step13",
+      "from": "obj",
+      "to": "base",
+      "label": "None",
+      "y": 656,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "id": "step14",
+      "from": "base",
+      "to": "click",
+      "label": "Đã lưu tên Phóng to",
+      "y": 688,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 11,
+          "end_line": 13
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 25
+        }
+      ]
+    },
+    {
+      "id": "step15",
+      "from": "click",
+      "to": "btn",
+      "label": "Đã gắn enlarge, nút bật",
+      "y": 720,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 25,
+          "end_line": 27
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 73
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 87
+        }
+      ]
+    },
+    {
+      "id": "step16",
+      "from": "btn",
+      "to": "main",
+      "label": "button",
+      "y": 752,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 87
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 71,
+          "end_line": 73
+        }
+      ]
+    }
+  ],
+  "activations": [
+    {
+      "participant": "obj",
+      "from": 288,
+      "to": 320
+    },
+    {
+      "participant": "base",
+      "from": 256,
+      "to": 352
+    },
+    {
+      "participant": "size",
+      "from": 224,
+      "to": 428
+    },
+    {
+      "participant": "win",
+      "from": 192,
+      "to": 460
+    },
+    {
+      "participant": "obj",
+      "from": 624,
+      "to": 656
+    },
+    {
+      "participant": "base",
+      "from": 592,
+      "to": 688
+    },
+    {
+      "participant": "click",
+      "from": 560,
+      "to": 720
+    },
+    {
+      "participant": "btn",
+      "from": 528,
+      "to": 752
+    }
+  ],
+  "cards": [
+    {
+      "title": "MRO của Window",
+      "items": [
+        "Window → ResizableMixin → Widget → object",
+        "Window chuyển title thành name. Mixin nhận width và height rồi chuyển name cho Widget."
+      ],
+      "dot": "cyan"
+    },
+    {
+      "title": "MRO của Button",
+      "items": [
+        "Button → ClickableMixin → Widget → object",
+        "Mixin kiểm tra on_click trước khi chuyển name cho Widget. Hàm enlarge chỉ chạy khi nút bật và nhận click."
+      ],
+      "dot": "emerald"
+    },
+    {
+      "title": "Đọc mũi tên trả về",
+      "items": [
+        "Mỗi __init__ hoàn tất với None. Các nhãn mô tả trạng thái đã thiết lập. Hai biểu thức tạo đối tượng lần lượt cho ra window và button."
+      ],
+      "dot": "amber"
+    }
+  ]
+}

@@ -1,0 +1,1381 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "browser-check",
+  "evidenceKind": "automated-browser",
+  "status": "pass",
+  "visualReview": "not-requested",
+  "provenance": "current",
+  "deliveryReceiptId": "76c260de-c7cd-4a99-bedd-153c0d1d1426",
+  "artifact": {
+    "path": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\transaction-workflow.html",
+    "sha256": "830c167b0c45241910d83be5e41daa2bc7b0340ef72071258d700f81e4634a6e",
+    "bytes": 882647
+  },
+  "state": {
+    "detail": "read",
+    "motion": "still"
+  },
+  "chrome": {
+    "status": "available",
+    "executable": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "diagnostics": [],
+  "containment": {
+    "status": "pass",
+    "policy": "fit-or-reader-declared-readable-vertical-scroll",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 2450,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "width-first",
+        "diagramType": "workflow",
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "checked",
+        "ok": true,
+        "readerWidth": 1376,
+        "diagramWidth": 1346,
+        "pageComposition": {
+          "bodyPaddingPx": 12,
+          "headerPx": 52,
+          "diagramChromePx": 78,
+          "svgPx": 2196,
+          "cardsPx": 113,
+          "viewBoxHeight": 1571
+        },
+        "viewBoxWidth": 963,
+        "workflowLanes": [
+          {
+            "frameId": "lane-2",
+            "heightPx": 513,
+            "nodeCount": 3,
+            "nodeIds": [
+              "available",
+              "save",
+              "returned"
+            ],
+            "nodeSpanPx": 415,
+            "spaceAboveNodesPx": 70,
+            "spaceBelowNodesPx": 28
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 500,
+            "nodeCount": 3,
+            "nodeIds": [
+              "rentCall",
+              "rentCheck",
+              "lease"
+            ],
+            "nodeSpanPx": 403,
+            "spaceAboveNodesPx": 70,
+            "spaceBelowNodesPx": 28
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 500,
+            "nodeCount": 3,
+            "nodeIds": [
+              "sellCall",
+              "sellCheck",
+              "sale"
+            ],
+            "nodeSpanPx": 403,
+            "spaceAboveNodesPx": 70,
+            "spaceBelowNodesPx": 28
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 352,
+            "nodeCount": 2,
+            "nodeIds": [
+              "inputError",
+              "busy"
+            ],
+            "nodeSpanPx": 252,
+            "spaceAboveNodesPx": 70,
+            "spaceBelowNodesPx": 31
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "Tên · tiền/tháng · số tháng",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "rentCall"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1600,
+        "height": 1000,
+        "theme": "light",
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 2687,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "width-first",
+        "diagramType": "workflow",
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "checked",
+        "ok": true,
+        "readerWidth": 1536,
+        "diagramWidth": 1444.5,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 84,
+          "svgPx": 2357,
+          "cardsPx": 123,
+          "viewBoxHeight": 1571
+        },
+        "viewBoxWidth": 963,
+        "workflowLanes": [
+          {
+            "frameId": "lane-2",
+            "heightPx": 551,
+            "nodeCount": 3,
+            "nodeIds": [
+              "available",
+              "save",
+              "returned"
+            ],
+            "nodeSpanPx": 446,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "rentCall",
+              "rentCheck",
+              "lease"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "sellCall",
+              "sellCheck",
+              "sale"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 378,
+            "nodeCount": 2,
+            "nodeIds": [
+              "inputError",
+              "busy"
+            ],
+            "nodeSpanPx": 270,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 33
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "Tên · tiền/tháng · số tháng",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "rentCall"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "theme": "light",
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "scrollWidth": 1920,
+        "scrollHeight": 2666,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "width-first",
+        "diagramType": "workflow",
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "checked",
+        "ok": true,
+        "readerWidth": 1856,
+        "diagramWidth": 1444.5,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 84,
+          "svgPx": 2357,
+          "cardsPx": 102,
+          "viewBoxHeight": 1571
+        },
+        "viewBoxWidth": 963,
+        "workflowLanes": [
+          {
+            "frameId": "lane-2",
+            "heightPx": 551,
+            "nodeCount": 3,
+            "nodeIds": [
+              "available",
+              "save",
+              "returned"
+            ],
+            "nodeSpanPx": 446,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "rentCall",
+              "rentCheck",
+              "lease"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "sellCall",
+              "sellCheck",
+              "sale"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 378,
+            "nodeCount": 2,
+            "nodeIds": [
+              "inputError",
+              "busy"
+            ],
+            "nodeSpanPx": 270,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 33
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "Tên · tiền/tháng · số tháng",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "rentCall"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "theme": "light",
+        "innerWidth": 2048,
+        "innerHeight": 1320,
+        "scrollWidth": 2048,
+        "scrollHeight": 2704,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "width-first",
+        "diagramType": "workflow",
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "checked",
+        "ok": true,
+        "readerWidth": 1920,
+        "diagramWidth": 1444.5,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 68,
+          "diagramChromePx": 94,
+          "svgPx": 2357,
+          "cardsPx": 122,
+          "viewBoxHeight": 1571
+        },
+        "viewBoxWidth": 963,
+        "workflowLanes": [
+          {
+            "frameId": "lane-2",
+            "heightPx": 551,
+            "nodeCount": 3,
+            "nodeIds": [
+              "available",
+              "save",
+              "returned"
+            ],
+            "nodeSpanPx": 446,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "rentCall",
+              "rentCheck",
+              "lease"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "sellCall",
+              "sellCheck",
+              "sale"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 378,
+            "nodeCount": 2,
+            "nodeIds": [
+              "inputError",
+              "busy"
+            ],
+            "nodeSpanPx": 270,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 33
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "Tên · tiền/tháng · số tháng",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "rentCall"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 44,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      }
+    ]
+  },
+  "themeStates": {
+    "status": "pass",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "requestedTheme": "light",
+        "resolvedTheme": "light",
+        "ok": true
+      },
+      {
+        "width": 1600,
+        "height": 1000,
+        "requestedTheme": "light",
+        "resolvedTheme": "light",
+        "ok": true
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "requestedTheme": "light",
+        "resolvedTheme": "light",
+        "ok": true
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "requestedTheme": "light",
+        "resolvedTheme": "light",
+        "ok": true
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "requestedTheme": "dark",
+        "resolvedTheme": "dark",
+        "ok": true
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "requestedTheme": "dark",
+        "resolvedTheme": "dark",
+        "ok": true
+      }
+    ]
+  },
+  "readability": {
+    "status": "pass",
+    "minimumProjectedNodeTextPx": 6,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 2450,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "width-first",
+        "diagramType": "workflow",
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "checked",
+        "ok": true,
+        "readerWidth": 1376,
+        "diagramWidth": 1346,
+        "pageComposition": {
+          "bodyPaddingPx": 12,
+          "headerPx": 52,
+          "diagramChromePx": 78,
+          "svgPx": 2196,
+          "cardsPx": 113,
+          "viewBoxHeight": 1571
+        },
+        "viewBoxWidth": 963,
+        "workflowLanes": [
+          {
+            "frameId": "lane-2",
+            "heightPx": 513,
+            "nodeCount": 3,
+            "nodeIds": [
+              "available",
+              "save",
+              "returned"
+            ],
+            "nodeSpanPx": 415,
+            "spaceAboveNodesPx": 70,
+            "spaceBelowNodesPx": 28
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 500,
+            "nodeCount": 3,
+            "nodeIds": [
+              "rentCall",
+              "rentCheck",
+              "lease"
+            ],
+            "nodeSpanPx": 403,
+            "spaceAboveNodesPx": 70,
+            "spaceBelowNodesPx": 28
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 500,
+            "nodeCount": 3,
+            "nodeIds": [
+              "sellCall",
+              "sellCheck",
+              "sale"
+            ],
+            "nodeSpanPx": 403,
+            "spaceAboveNodesPx": 70,
+            "spaceBelowNodesPx": 28
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 352,
+            "nodeCount": 2,
+            "nodeIds": [
+              "inputError",
+              "busy"
+            ],
+            "nodeSpanPx": 252,
+            "spaceAboveNodesPx": 70,
+            "spaceBelowNodesPx": 31
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "Tên · tiền/tháng · số tháng",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "rentCall"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1600,
+        "height": 1000,
+        "theme": "light",
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 2687,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "width-first",
+        "diagramType": "workflow",
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "checked",
+        "ok": true,
+        "readerWidth": 1536,
+        "diagramWidth": 1444.5,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 84,
+          "svgPx": 2357,
+          "cardsPx": 123,
+          "viewBoxHeight": 1571
+        },
+        "viewBoxWidth": 963,
+        "workflowLanes": [
+          {
+            "frameId": "lane-2",
+            "heightPx": 551,
+            "nodeCount": 3,
+            "nodeIds": [
+              "available",
+              "save",
+              "returned"
+            ],
+            "nodeSpanPx": 446,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "rentCall",
+              "rentCheck",
+              "lease"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "sellCall",
+              "sellCheck",
+              "sale"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 378,
+            "nodeCount": 2,
+            "nodeIds": [
+              "inputError",
+              "busy"
+            ],
+            "nodeSpanPx": 270,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 33
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "Tên · tiền/tháng · số tháng",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "rentCall"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "theme": "light",
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "scrollWidth": 1920,
+        "scrollHeight": 2666,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "width-first",
+        "diagramType": "workflow",
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "checked",
+        "ok": true,
+        "readerWidth": 1856,
+        "diagramWidth": 1444.5,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 84,
+          "svgPx": 2357,
+          "cardsPx": 102,
+          "viewBoxHeight": 1571
+        },
+        "viewBoxWidth": 963,
+        "workflowLanes": [
+          {
+            "frameId": "lane-2",
+            "heightPx": 551,
+            "nodeCount": 3,
+            "nodeIds": [
+              "available",
+              "save",
+              "returned"
+            ],
+            "nodeSpanPx": 446,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "rentCall",
+              "rentCheck",
+              "lease"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "sellCall",
+              "sellCheck",
+              "sale"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 378,
+            "nodeCount": 2,
+            "nodeIds": [
+              "inputError",
+              "busy"
+            ],
+            "nodeSpanPx": 270,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 33
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "Tên · tiền/tháng · số tháng",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "rentCall"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "theme": "light",
+        "innerWidth": 2048,
+        "innerHeight": 1320,
+        "scrollWidth": 2048,
+        "scrollHeight": 2704,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "width-first",
+        "diagramType": "workflow",
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "checked",
+        "ok": true,
+        "readerWidth": 1920,
+        "diagramWidth": 1444.5,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 68,
+          "diagramChromePx": 94,
+          "svgPx": 2357,
+          "cardsPx": 122,
+          "viewBoxHeight": 1571
+        },
+        "viewBoxWidth": 963,
+        "workflowLanes": [
+          {
+            "frameId": "lane-2",
+            "heightPx": 551,
+            "nodeCount": 3,
+            "nodeIds": [
+              "available",
+              "save",
+              "returned"
+            ],
+            "nodeSpanPx": 446,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "rentCall",
+              "rentCheck",
+              "lease"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "sellCall",
+              "sellCheck",
+              "sale"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 378,
+            "nodeCount": 2,
+            "nodeIds": [
+              "inputError",
+              "busy"
+            ],
+            "nodeSpanPx": 270,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 33
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "Tên · tiền/tháng · số tháng",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "rentCall"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 44,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      }
+    ]
+  },
+  "viewerChrome": {
+    "status": "pass",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 2450,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "width-first",
+        "diagramType": "workflow",
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "checked",
+        "ok": true,
+        "readerWidth": 1376,
+        "diagramWidth": 1346,
+        "pageComposition": {
+          "bodyPaddingPx": 12,
+          "headerPx": 52,
+          "diagramChromePx": 78,
+          "svgPx": 2196,
+          "cardsPx": 113,
+          "viewBoxHeight": 1571
+        },
+        "viewBoxWidth": 963,
+        "workflowLanes": [
+          {
+            "frameId": "lane-2",
+            "heightPx": 513,
+            "nodeCount": 3,
+            "nodeIds": [
+              "available",
+              "save",
+              "returned"
+            ],
+            "nodeSpanPx": 415,
+            "spaceAboveNodesPx": 70,
+            "spaceBelowNodesPx": 28
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 500,
+            "nodeCount": 3,
+            "nodeIds": [
+              "rentCall",
+              "rentCheck",
+              "lease"
+            ],
+            "nodeSpanPx": 403,
+            "spaceAboveNodesPx": 70,
+            "spaceBelowNodesPx": 28
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 500,
+            "nodeCount": 3,
+            "nodeIds": [
+              "sellCall",
+              "sellCheck",
+              "sale"
+            ],
+            "nodeSpanPx": 403,
+            "spaceAboveNodesPx": 70,
+            "spaceBelowNodesPx": 28
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 352,
+            "nodeCount": 2,
+            "nodeIds": [
+              "inputError",
+              "busy"
+            ],
+            "nodeSpanPx": 252,
+            "spaceAboveNodesPx": 70,
+            "spaceBelowNodesPx": 31
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "Tên · tiền/tháng · số tháng",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "rentCall"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1600,
+        "height": 1000,
+        "theme": "light",
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 2687,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "width-first",
+        "diagramType": "workflow",
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "checked",
+        "ok": true,
+        "readerWidth": 1536,
+        "diagramWidth": 1444.5,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 84,
+          "svgPx": 2357,
+          "cardsPx": 123,
+          "viewBoxHeight": 1571
+        },
+        "viewBoxWidth": 963,
+        "workflowLanes": [
+          {
+            "frameId": "lane-2",
+            "heightPx": 551,
+            "nodeCount": 3,
+            "nodeIds": [
+              "available",
+              "save",
+              "returned"
+            ],
+            "nodeSpanPx": 446,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "rentCall",
+              "rentCheck",
+              "lease"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "sellCall",
+              "sellCheck",
+              "sale"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 378,
+            "nodeCount": 2,
+            "nodeIds": [
+              "inputError",
+              "busy"
+            ],
+            "nodeSpanPx": 270,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 33
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "Tên · tiền/tháng · số tháng",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "rentCall"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "theme": "light",
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "scrollWidth": 1920,
+        "scrollHeight": 2666,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "width-first",
+        "diagramType": "workflow",
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "checked",
+        "ok": true,
+        "readerWidth": 1856,
+        "diagramWidth": 1444.5,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 84,
+          "svgPx": 2357,
+          "cardsPx": 102,
+          "viewBoxHeight": 1571
+        },
+        "viewBoxWidth": 963,
+        "workflowLanes": [
+          {
+            "frameId": "lane-2",
+            "heightPx": 551,
+            "nodeCount": 3,
+            "nodeIds": [
+              "available",
+              "save",
+              "returned"
+            ],
+            "nodeSpanPx": 446,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "rentCall",
+              "rentCheck",
+              "lease"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "sellCall",
+              "sellCheck",
+              "sale"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 378,
+            "nodeCount": 2,
+            "nodeIds": [
+              "inputError",
+              "busy"
+            ],
+            "nodeSpanPx": 270,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 33
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "Tên · tiền/tháng · số tháng",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "rentCall"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "theme": "light",
+        "innerWidth": 2048,
+        "innerHeight": 1320,
+        "scrollWidth": 2048,
+        "scrollHeight": 2704,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "width-first",
+        "diagramType": "workflow",
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "checked",
+        "ok": true,
+        "readerWidth": 1920,
+        "diagramWidth": 1444.5,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 68,
+          "diagramChromePx": 94,
+          "svgPx": 2357,
+          "cardsPx": 122,
+          "viewBoxHeight": 1571
+        },
+        "viewBoxWidth": 963,
+        "workflowLanes": [
+          {
+            "frameId": "lane-2",
+            "heightPx": 551,
+            "nodeCount": 3,
+            "nodeIds": [
+              "available",
+              "save",
+              "returned"
+            ],
+            "nodeSpanPx": 446,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "rentCall",
+              "rentCheck",
+              "lease"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 537,
+            "nodeCount": 3,
+            "nodeIds": [
+              "sellCall",
+              "sellCheck",
+              "sale"
+            ],
+            "nodeSpanPx": 432,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 30
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 378,
+            "nodeCount": 2,
+            "nodeIds": [
+              "inputError",
+              "busy"
+            ],
+            "nodeSpanPx": 270,
+            "spaceAboveNodesPx": 75,
+            "spaceBelowNodesPx": 33
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "Tên · tiền/tháng · số tháng",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "rentCall"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 44,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      }
+    ]
+  },
+  "captures": {
+    "status": "not-requested",
+    "screenshots": [],
+    "contactSheet": null
+  },
+  "sidecars": {
+    "receipt": "transaction-workflow.browser-check.json",
+    "files": []
+  }
+}

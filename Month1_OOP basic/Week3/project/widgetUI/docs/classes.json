@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "diagram_type": "class",
+  "meta": {
+    "title": "Widget UI · Các lớp và mixin",
+    "locale": "en",
+    "output": "classes.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/QuangMinh1411/Python_OOP_Roadmap",
+      "revision": "b46cf00733340c8dc912050ace611fa7201a1019"
+    }
+  },
+  "layout": {
+    "mode": "grid"
+  },
+  "types": [
+    {
+      "id": "ClickableMixin",
+      "label": "ClickableMixin",
+      "kind": "class",
+      "sublabel": "Xử lý cú nhấn",
+      "attributes": [
+        {
+          "name": "_enabled",
+          "type": "bool",
+          "visibility": "protected"
+        },
+        {
+          "name": "_on_click",
+          "type": "Callable[[], None]",
+          "visibility": "protected"
+        }
+      ],
+      "methods": [
+        {
+          "name": "enable",
+          "returns": "None",
+          "parameters": "",
+          "visibility": "public"
+        },
+        {
+          "name": "disable",
+          "returns": "None",
+          "parameters": "",
+          "visibility": "public"
+        },
+        {
+          "name": "click",
+          "returns": "bool",
+          "parameters": "",
+          "visibility": "public"
+        },
+        {
+          "name": "render",
+          "returns": "str",
+          "parameters": "",
+          "visibility": "public"
+        }
+      ],
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 19,
+          "end_line": 43
+        }
+      ]
+    },
+    {
+      "id": "Widget",
+      "label": "Widget",
+      "kind": "class",
+      "sublabel": "Lưu tên hiển thị",
+      "attributes": [
+        {
+          "name": "name",
+          "type": "str",
+          "visibility": "public"
+        }
+      ],
+      "methods": [
+        {
+          "name": "__init__",
+          "returns": "None",
+          "parameters": "name: str",
+          "visibility": "public"
+        },
+        {
+          "name": "render",
+          "returns": "str",
+          "parameters": "",
+          "visibility": "public"
+        }
+      ],
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 6,
+          "end_line": 16
+        }
+      ]
+    },
+    {
+      "id": "ResizableMixin",
+      "label": "ResizableMixin",
+      "kind": "class",
+      "sublabel": "Quản lý kích thước",
+      "attributes": [
+        {
+          "name": "width",
+          "type": "int",
+          "visibility": "public"
+        },
+        {
+          "name": "height",
+          "type": "int",
+          "visibility": "public"
+        }
+      ],
+      "methods": [
+        {
+          "name": "resize",
+          "returns": "None",
+          "parameters": "width: int, height: int",
+          "visibility": "public"
+        },
+        {
+          "name": "render",
+          "returns": "str",
+          "parameters": "",
+          "visibility": "public"
+        }
+      ],
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 46,
+          "end_line": 68
+        }
+      ]
+    },
+    {
+      "id": "Button",
+      "label": "Button",
+      "kind": "class",
+      "sublabel": "Dùng nhãn làm tên",
+      "attributes": [],
+      "methods": [
+        {
+          "name": "__init__",
+          "returns": "None",
+          "parameters": "label: str, *, on_click: Callable[[], None]",
+          "visibility": "public"
+        }
+      ],
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 71,
+          "end_line": 73
+        }
+      ]
+    },
+    {
+      "id": "Window",
+      "label": "Window",
+      "kind": "class",
+      "sublabel": "Dùng tiêu đề làm tên",
+      "attributes": [],
+      "methods": [
+        {
+          "name": "__init__",
+          "returns": "None",
+          "parameters": "title: str, *, width: int = 800, height: int = 600",
+          "visibility": "public"
+        }
+      ],
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 76,
+          "end_line": 78
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "ButtonClickableMixin",
+      "from": "Button",
+      "to": "ClickableMixin",
+      "kind": "inheritance",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 71,
+          "end_line": 73
+        }
+      ]
+    },
+    {
+      "id": "ButtonWidget",
+      "from": "Button",
+      "to": "Widget",
+      "kind": "inheritance",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 71,
+          "end_line": 73
+        }
+      ]
+    },
+    {
+      "id": "WindowResizableMixin",
+      "from": "Window",
+      "to": "ResizableMixin",
+      "kind": "inheritance",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 76,
+          "end_line": 78
+        }
+      ]
+    },
+    {
+      "id": "WindowWidget",
+      "from": "Window",
+      "to": "Widget",
+      "kind": "inheritance",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 76,
+          "end_line": 78
+        }
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Thứ tự tra cứu",
+      "items": [
+        "Button → ClickableMixin → Widget → object",
+        "Window → ResizableMixin → Widget → object"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Hai đối tượng phối hợp ra sao?",
+      "items": [
+        "main() gắn enlarge vào nút. Hàm này gọi resize() trên cửa sổ. Button không cần biết kích thước của Window."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Thuộc tính chỉ đọc",
+      "items": [
+        "Đọc kích thước qua width và height. Khi cần thay đổi, gọi resize() để kiểm tra cả hai chiều trước khi lưu."
+      ]
+    }
+  ]
+}

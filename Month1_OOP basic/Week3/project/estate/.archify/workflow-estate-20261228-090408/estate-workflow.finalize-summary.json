@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\estate-candidate.json",
+    "sha256": "ced230d7619896eada612ef5f51b6009c38143afdf2941a520a4823b8970c5c7",
+    "bytes": 29876
+  },
+  "artifact": {
+    "path": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\estate-workflow.html",
+    "sha256": "7a96584fa903a35516ccb549fe7f2bb67510f917a2d8b992b53d8513943cf7dc",
+    "bytes": 894549
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\estate-workflow.finalize.json",
+    "summaryReceipt": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\estate-workflow.finalize-summary.json",
+    "browserCheckReceipt": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\estate-workflow.browser-check.json"
+  },
+  "repositoryReferences": {
+    "status": "verified",
+    "revision": "b46cf00733340c8dc912050ace611fa7201a1019",
+    "count": 48
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.5.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-28T02:05:57.538Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 7473,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

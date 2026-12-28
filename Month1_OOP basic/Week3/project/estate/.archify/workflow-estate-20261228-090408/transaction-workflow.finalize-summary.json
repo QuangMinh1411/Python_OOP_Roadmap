@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\transaction-candidate.json",
+    "sha256": "a6561da5cb2ef83e9129ac01f720fb093baa5140f0584be9ed5c034b8a1a0fb6",
+    "bytes": 12235
+  },
+  "artifact": {
+    "path": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\transaction-workflow.html",
+    "sha256": "830c167b0c45241910d83be5e41daa2bc7b0340ef72071258d700f81e4634a6e",
+    "bytes": 882647
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\transaction-workflow.finalize.json",
+    "summaryReceipt": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\transaction-workflow.finalize-summary.json",
+    "browserCheckReceipt": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\transaction-workflow.browser-check.json"
+  },
+  "repositoryReferences": {
+    "status": "verified",
+    "revision": "b46cf00733340c8dc912050ace611fa7201a1019",
+    "count": 36
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.5.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-28T02:05:57.538Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 7072,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

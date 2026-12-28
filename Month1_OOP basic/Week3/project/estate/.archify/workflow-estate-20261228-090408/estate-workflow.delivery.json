@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "c7e24d34-ea6a-411e-a765-06d13f2c0142",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\estate-candidate.json",
+  "output": "D:\\Quang\\Study\\Python\\OOP Roadmap\\Month1_OOP basic\\Week3\\project\\estate\\.archify\\workflow-estate-20261228-090408\\estate-workflow.html",
+  "specification": {
+    "sha256": "ced230d7619896eada612ef5f51b6009c38143afdf2941a520a4823b8970c5c7",
+    "bytes": 29876
+  },
+  "artifact": {
+    "sha256": "7a96584fa903a35516ccb549fe7f2bb67510f917a2d8b992b53d8513943cf7dc",
+    "bytes": 894549
+  }
+}

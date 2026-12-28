@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<title>Kiểm tra sơ đồ trong tài liệu</title>
+<style>body{font:16px/1.6 system-ui;margin:24px auto;max-width:1100px;color:#172033;background:#fff}img{display:block;max-width:100%;height:auto}h2{margin:16px 0}</style>
+<h2>Luồng chạy chương trình</h2>
+<img src="estate-workflow.svg" alt="Luồng main và các nhánh lỗi">
+<p>Chạy tuần tự: khởi tạo, đăng ký, in tài sản trống, cho thuê N01, bán CH01, kết thúc thuê N01, in danh sách trống và MRO. Các nhánh lỗi ném ValueError và dừng main.</p>
+<h2>Kiểm tra và ghi giao dịch</h2>
+<img src="transaction-workflow.svg" alt="Kiểm tra và ghi giao dịch">
+<p>Thuê và bán là hai lời gọi độc lập, cùng kiểm tra tài sản còn trống trước khi ghi. Dữ liệu sai hoặc tài sản đã giao dịch đều bị từ chối.</p>
+</html>

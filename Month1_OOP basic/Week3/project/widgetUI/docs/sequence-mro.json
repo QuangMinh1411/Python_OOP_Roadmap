@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "diagram_type": "sequence",
+  "meta": {
+    "title": "Widget UI · Đổi thứ tự hai mixin",
+    "output": "sequence-mro.html",
+    "locale": "en",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/QuangMinh1411/Python_OOP_Roadmap",
+      "revision": "b46cf00733340c8dc912050ace611fa7201a1019"
+    }
+  },
+  "participants": [
+    {
+      "id": "test",
+      "label": "WidgetTests",
+      "type": "frontend",
+      "sublabel": "Kiểm thử",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 55,
+          "end_line": 69
+        }
+      ]
+    },
+    {
+      "id": "click",
+      "label": "ClickableMixin",
+      "type": "backend",
+      "sublabel": "Trạng thái nút",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 19,
+          "end_line": 43
+        }
+      ]
+    },
+    {
+      "id": "size",
+      "label": "ResizableMixin",
+      "type": "backend",
+      "sublabel": "Kích thước",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 46,
+          "end_line": 68
+        }
+      ]
+    },
+    {
+      "id": "base",
+      "label": "Widget",
+      "type": "backend",
+      "sublabel": "Tên hiển thị",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 6,
+          "end_line": 16
+        }
+      ]
+    }
+  ],
+  "segments": [
+    {
+      "label": "01 · Panel",
+      "from": 154,
+      "to": 370
+    },
+    {
+      "label": "02 · OtherPanel",
+      "from": 382,
+      "to": 598
+    }
+  ],
+  "messages": [
+    {
+      "id": "step1",
+      "from": "test",
+      "to": "click",
+      "label": "panel.render()",
+      "y": 192,
+      "variant": "default",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 56,
+          "end_line": 57
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 65,
+          "end_line": 69
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 41,
+          "end_line": 43
+        }
+      ]
+    },
+    {
+      "id": "step2",
+      "from": "click",
+      "to": "size",
+      "label": "super().render()",
+      "y": 224,
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 43
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 56
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 67,
+          "end_line": 68
+        }
+      ]
+    },
+    {
+      "id": "step3",
+      "from": "size",
+      "to": "base",
+      "label": "super().render()",
+      "y": 256,
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 68
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 56
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 15,
+          "end_line": 16
+        }
+      ]
+    },
+    {
+      "id": "step4",
+      "from": "base",
+      "to": "size",
+      "label": "Panel [Ảnh]",
+      "y": 288,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 15,
+          "end_line": 16
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 56
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 65
+        }
+      ]
+    },
+    {
+      "id": "step5",
+      "from": "size",
+      "to": "click",
+      "label": "Panel [Ảnh] 300 × 200 px",
+      "y": 320,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 67,
+          "end_line": 68
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 65,
+          "end_line": 69
+        }
+      ]
+    },
+    {
+      "id": "step6",
+      "from": "click",
+      "to": "test",
+      "label": "Panel [Ảnh] 300 × 200 px (bật)",
+      "y": 352,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 41,
+          "end_line": 43
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 62,
+          "end_line": 69
+        }
+      ]
+    },
+    {
+      "id": "step7",
+      "from": "test",
+      "to": "size",
+      "label": "panel.render()",
+      "y": 420,
+      "variant": "default",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 59,
+          "end_line": 60
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 65,
+          "end_line": 69
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 67,
+          "end_line": 68
+        }
+      ]
+    },
+    {
+      "id": "step8",
+      "from": "size",
+      "to": "click",
+      "label": "super().render()",
+      "y": 452,
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 68
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 59
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 41,
+          "end_line": 43
+        }
+      ]
+    },
+    {
+      "id": "step9",
+      "from": "click",
+      "to": "base",
+      "label": "super().render()",
+      "y": 484,
+      "variant": "emphasis",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 43
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 59
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 15,
+          "end_line": 16
+        }
+      ]
+    },
+    {
+      "id": "step10",
+      "from": "base",
+      "to": "click",
+      "label": "OtherPanel [Ảnh]",
+      "y": 516,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 15,
+          "end_line": 16
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 59
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 65
+        }
+      ]
+    },
+    {
+      "id": "step11",
+      "from": "click",
+      "to": "size",
+      "label": "OtherPanel [Ảnh] (bật)",
+      "y": 548,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 41,
+          "end_line": 43
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 65,
+          "end_line": 69
+        }
+      ]
+    },
+    {
+      "id": "step12",
+      "from": "size",
+      "to": "test",
+      "label": "OtherPanel [Ảnh] (bật) 300 × 200 px",
+      "y": 580,
+      "variant": "return",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 67,
+          "end_line": 68
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 62,
+          "end_line": 69
+        }
+      ]
+    }
+  ],
+  "activations": [
+    {
+      "participant": "base",
+      "from": 256,
+      "to": 288
+    },
+    {
+      "participant": "size",
+      "from": 224,
+      "to": 320
+    },
+    {
+      "participant": "click",
+      "from": 192,
+      "to": 352
+    },
+    {
+      "participant": "base",
+      "from": 484,
+      "to": 516
+    },
+    {
+      "participant": "click",
+      "from": 452,
+      "to": 548
+    },
+    {
+      "participant": "size",
+      "from": 420,
+      "to": 580
+    }
+  ],
+  "cards": [
+    {
+      "title": "Panel",
+      "items": [
+        "Panel → ClickableMixin → ResizableMixin → Widget → object",
+        "ClickableMixin gọi ResizableMixin rồi nối trạng thái sau kích thước."
+      ],
+      "dot": "cyan"
+    },
+    {
+      "title": "OtherPanel",
+      "items": [
+        "OtherPanel → ResizableMixin → ClickableMixin → Widget → object",
+        "ClickableMixin gọi Widget. ResizableMixin nối kích thước sau trạng thái."
+      ],
+      "dot": "emerald"
+    },
+    {
+      "title": "Đọc theo chiều trả về",
+      "items": [
+        "Cả hai lần, Widget tạo chuỗi gốc. Mixin được gọi đầu tiên nối phần của mình sau cùng."
+      ],
+      "dot": "amber"
+    }
+  ]
+}

@@ -8,6 +8,26 @@ python -X utf8 "Month1_OOP basic/Week3/project/estate/real_estate.py"
 
 Trong ví dụ, Lan thuê nhà N01 với giá 12 triệu đồng/tháng trong 6 tháng, tổng cộng 72 triệu đồng. Minh mua căn hộ CH01 với giá 2,5 tỷ đồng. Khi hợp đồng của Lan kết thúc, chỉ N01 trở lại danh sách còn trống.
 
+## Sơ đồ luồng hoạt động
+
+### Luồng chạy chương trình
+
+![Luồng chạy main và các nhánh lỗi](.archify/workflow-estate-20261228-090408/estate-workflow.svg)
+
+`main()` tạo và đăng ký N01, CH01; in danh sách còn trống; cho Lan thuê N01; bán CH01 cho Minh; kết thúc hợp đồng thuê N01; rồi in danh sách còn trống và MRO. Cuối luồng, chỉ N01 còn trống. Các nhánh lỗi thể hiện điều kiện từ chối của từng phương thức; dữ liệu mẫu đi theo luồng thành công. Nếu gặp `ValueError`, `main()` dừng vì không bắt ngoại lệ.
+
+[Mở sơ đồ tương tác: luồng chương trình](.archify/workflow-estate-20261228-090408/estate-workflow.html).
+
+### Kiểm tra và ghi giao dịch
+
+![Luồng kiểm tra cho thuê, bán và ghi nhận giao dịch](.archify/workflow-estate-20261228-090408/transaction-workflow.svg)
+
+`rent()` và `sell()` là hai lời gọi độc lập. Mỗi lời gọi kiểm tra dữ liệu, tạo `Lease` hoặc `Sale`, rồi gọi `_record()` để kiểm tra tài sản còn trống trước khi ghi. Dữ liệu không hợp lệ hoặc tài sản đang có giao dịch đều bị từ chối và giữ nguyên giao dịch hiện tại.
+
+`end_lease()` chỉ đặt giao dịch về `None` khi đang có `Lease`; chương trình không tự kết thúc hợp đồng theo thời gian. Tài sản đã bán vẫn nằm trong registry nhưng không xuất hiện trong `available()`.
+
+[Mở sơ đồ tương tác: kiểm tra giao dịch](.archify/workflow-estate-20261228-090408/transaction-workflow.html). Nội dung sơ đồ bằng tiếng Việt; các nút điều khiển cố định của trình xem dùng tiếng Anh. Bản JSON nguồn và các kết quả kiểm tra được lưu cùng thư mục với HTML/SVG.
+
 ## Kế thừa và Mixin
 
 `House` và `Apartment` đều là `Property`. Vì vậy, `PropertyRegistry` có thể lưu cả hai và vòng lặp trong `main()` chỉ cần gọi `item.describe()`. Mỗi lớp dùng `super().describe()` để lấy phần mô tả chung, sau đó thêm số tầng của nhà (`floors`) hoặc tầng của căn hộ (`floor`).

@@ -1,0 +1,473 @@
+{
+  "schema_version": 2,
+  "diagram_type": "workflow",
+  "meta": {
+    "title": "Estate — kiểm tra & ghi giao dịch",
+    "locale": "en",
+    "output": "Month1_OOP basic/Week3/project/estate/.archify/workflow-estate-20261228-090408/transaction-workflow.html",
+    "quality_profile": "showcase",
+    "repository": {
+      "url": "https://github.com/QuangMinh1411/Python_OOP_Roadmap",
+      "revision": "b46cf00733340c8dc912050ace611fa7201a1019"
+    },
+    "legend": {
+      "entries": {
+        "backend": {
+          "label": "Xử lý Python"
+        },
+        "frontend": {
+          "label": "Kết quả console"
+        },
+        "security": {
+          "label": "ValueError"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "rent",
+      "label": "RentalMixin.rent()"
+    },
+    {
+      "id": "sell",
+      "label": "SaleMixin.sell()"
+    },
+    {
+      "id": "record",
+      "label": "Property._record()"
+    },
+    {
+      "id": "EX",
+      "label": "Từ chối giao dịch",
+      "variant": "exception"
+    }
+  ],
+  "mainPath": [
+    "rentCall",
+    "rentCheck",
+    "lease",
+    "available",
+    "save",
+    "returned"
+  ],
+  "nodes": [
+    {
+      "id": "rentCall",
+      "lane": "rent",
+      "col": 0,
+      "type": "backend",
+      "label": "Gọi rent()",
+      "sublabel": "Tên · tiền/tháng · số tháng",
+      "icon": "calendar",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 79,
+          "end_line": 88
+        }
+      ]
+    },
+    {
+      "id": "rentCheck",
+      "lane": "rent",
+      "col": 1,
+      "type": "backend",
+      "label": "Kiểm tra thuê",
+      "sublabel": "Tên có chữ · int > 0",
+      "icon": "filter",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 79,
+          "end_line": 85
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 7,
+          "end_line": 10
+        }
+      ],
+      "detail": "Tên sau khi bỏ khoảng trắng phải khác rỗng. Tiền mỗi tháng và số tháng phải có type là int và lớn hơn 0; bool không hợp lệ."
+    },
+    {
+      "id": "lease",
+      "lane": "rent",
+      "col": 2,
+      "type": "backend",
+      "label": "Tạo Lease",
+      "sublabel": "Chuẩn hóa tên người thuê",
+      "icon": "doc",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 13,
+          "end_line": 21
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 82,
+          "end_line": 87
+        }
+      ],
+      "detail": "Hợp đồng bất biến. Tổng tiền thuê bằng tiền mỗi tháng nhân số tháng."
+    },
+    {
+      "id": "sellCall",
+      "lane": "sell",
+      "col": 0,
+      "type": "backend",
+      "label": "Gọi sell()",
+      "sublabel": "Tên người mua · giá bán",
+      "icon": "briefcase",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 105,
+          "end_line": 110
+        }
+      ]
+    },
+    {
+      "id": "sellCheck",
+      "lane": "sell",
+      "col": 1,
+      "type": "backend",
+      "label": "Kiểm tra bán",
+      "sublabel": "Tên có chữ · giá int > 0",
+      "icon": "search",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 105,
+          "end_line": 108
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 7,
+          "end_line": 10
+        }
+      ],
+      "detail": "Tên sau khi bỏ khoảng trắng phải khác rỗng. Giá bán phải có type là int và lớn hơn 0; bool không hợp lệ."
+    },
+    {
+      "id": "sale",
+      "lane": "sell",
+      "col": 2,
+      "type": "backend",
+      "label": "Tạo Sale",
+      "sublabel": "Chuẩn hóa tên người mua",
+      "icon": "doc",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 24,
+          "end_line": 27
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 108,
+          "end_line": 109
+        }
+      ]
+    },
+    {
+      "id": "available",
+      "lane": "record",
+      "col": 3,
+      "type": "backend",
+      "label": "Tài sản còn trống?",
+      "sublabel": "transaction is None",
+      "icon": "decision",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 49,
+          "end_line": 54
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 61,
+          "end_line": 64
+        }
+      ],
+      "detail": "Hai mixin đều gọi cùng phương thức ghi nhận. Chỉ một giao dịch được ghi tại một thời điểm."
+    },
+    {
+      "id": "save",
+      "lane": "record",
+      "col": 4,
+      "type": "backend",
+      "label": "Ghi giao dịch",
+      "sublabel": "_transaction = Lease / Sale",
+      "icon": "edit",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 61,
+          "end_line": 64
+        }
+      ]
+    },
+    {
+      "id": "returned",
+      "lane": "record",
+      "col": 5,
+      "type": "backend",
+      "label": "Trả Lease / Sale",
+      "sublabel": "Đang cho thuê / Đã bán",
+      "icon": "success",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 74,
+          "end_line": 88
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 99,
+          "end_line": 110
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 61,
+          "end_line": 64
+        }
+      ],
+      "detail": "Sau khi ghi nhận, lời gọi thuê hoặc bán trả đối tượng vừa tạo. Nhận diện Đã bán do SaleMixin.status xử lý.",
+      "href": "estate-workflow.html"
+    },
+    {
+      "id": "inputError",
+      "lane": "EX",
+      "col": 1,
+      "type": "security",
+      "label": "Đầu vào không hợp lệ",
+      "sublabel": "ValueError · Giữ giao dịch",
+      "icon": "failure",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 7,
+          "end_line": 9
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 79,
+          "end_line": 85
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 105,
+          "end_line": 108
+        }
+      ]
+    },
+    {
+      "id": "busy",
+      "lane": "EX",
+      "col": 3,
+      "type": "security",
+      "label": "Tài sản đã giao dịch",
+      "sublabel": "ValueError · Giữ giao dịch",
+      "icon": "lock",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 61,
+          "end_line": 64
+        }
+      ],
+      "detail": "Không thể thuê hoặc bán tiếp khi đang có Lease hoặc Sale. Từ chối trước câu lệnh ghi."
+    }
+  ],
+  "edges": [
+    {
+      "from": "rentCall",
+      "to": "rentCheck",
+      "label": "Kiểm tra tham số",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 79,
+          "end_line": 85
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "rentCheck",
+      "to": "lease",
+      "label": "Tất cả hợp lệ",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 80,
+          "end_line": 86
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "lease",
+      "to": "available",
+      "label": "Gọi _record(lease)",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 87,
+          "end_line": 87
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "sellCall",
+      "to": "sellCheck",
+      "label": "Kiểm tra tham số",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 105,
+          "end_line": 108
+        }
+      ],
+      "variant": "default"
+    },
+    {
+      "from": "sellCheck",
+      "to": "sale",
+      "label": "Tất cả hợp lệ",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 106,
+          "end_line": 108
+        }
+      ],
+      "variant": "default"
+    },
+    {
+      "from": "sale",
+      "to": "available",
+      "label": "Gọi _record(sale)",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 109,
+          "end_line": 109
+        }
+      ],
+      "variant": "default"
+    },
+    {
+      "from": "available",
+      "to": "save",
+      "label": "Có: transaction là None",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 53,
+          "end_line": 54
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 61,
+          "end_line": 64
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "save",
+      "to": "returned",
+      "label": "Ghi thành công → trả về",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 61,
+          "end_line": 64
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 87,
+          "end_line": 88
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 109,
+          "end_line": 110
+        }
+      ],
+      "variant": "emphasis"
+    },
+    {
+      "from": "rentCheck",
+      "to": "inputError",
+      "label": "Tên rỗng / số sai",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 79,
+          "end_line": 85
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 7,
+          "end_line": 9
+        }
+      ],
+      "role": "error",
+      "variant": "security"
+    },
+    {
+      "from": "sellCheck",
+      "to": "inputError",
+      "label": "Tên rỗng / giá sai",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 105,
+          "end_line": 108
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 7,
+          "end_line": 9
+        }
+      ],
+      "role": "error",
+      "variant": "security"
+    },
+    {
+      "from": "available",
+      "to": "busy",
+      "label": "Không: đang thuê / đã bán",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/estate/real_estate.py",
+          "line": 61,
+          "end_line": 63
+        }
+      ],
+      "role": "error",
+      "variant": "security"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Thứ tự xử lý",
+      "items": [
+        "Thuê và bán là hai lời gọi độc lập. Mỗi lời gọi kiểm tra dữ liệu, tạo đối tượng giao dịch rồi mới kiểm tra tài sản còn trống."
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Mở lại tài sản cho thuê",
+      "items": [
+        "end_lease() chỉ chấp nhận Lease và đặt giao dịch về None. Với Sale hoặc None, phương thức ném ValueError; không có thao tác hủy bán."
+      ]
+    }
+  ]
+}

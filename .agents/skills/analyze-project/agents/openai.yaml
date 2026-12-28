@@ -1,0 +1,14 @@
+interface:
+  display_name: Analyze Project
+  short_description: Phân tích cấu trúc và kiến trúc mã nguồn
+  default_prompt: Dùng $analyze-project để phân tích dự án hiện tại và tạo tài liệu
+    Markdown kèm sơ đồ Mermaid.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

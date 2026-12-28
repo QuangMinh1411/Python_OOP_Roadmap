@@ -1,0 +1,478 @@
+{
+  "meta": {
+    "repository": {
+      "url": "https://github.com/QuangMinh1411/Python_OOP_Roadmap",
+      "revision": "b46cf00733340c8dc912050ace611fa7201a1019"
+    },
+    "locale": "en",
+    "output": "workflow.html",
+    "quality_profile": "showcase",
+    "title": "Widget UI · Khi nào cửa sổ đổi kích thước?",
+    "legend": {
+      "entries": {
+        "frontend": {
+          "label": "Lời gọi"
+        },
+        "backend": {
+          "label": "Xử lý"
+        },
+        "security": {
+          "label": "Ngoại lệ"
+        }
+      }
+    }
+  },
+  "lanes": [
+    {
+      "id": "button",
+      "label": "Button"
+    },
+    {
+      "id": "action",
+      "label": "Hàm xử lý"
+    },
+    {
+      "id": "window",
+      "label": "Window"
+    },
+    {
+      "id": "EX",
+      "label": "Ngoại lệ",
+      "variant": "exception"
+    }
+  ],
+  "mainPath": [
+    "press",
+    "enabled",
+    "enlarge",
+    "request",
+    "valid",
+    "save",
+    "done"
+  ],
+  "nodes": [
+    {
+      "id": "press",
+      "lane": "button",
+      "col": 0,
+      "type": "frontend",
+      "icon": "terminal",
+      "label": "Nhấn Phóng to",
+      "sublabel": "Ban đầu 800 × 600 px",
+      "detail": "Demo tạo cửa sổ Soạn thảo và gắn hàm enlarge cho nút Phóng to. Lần đầu nút tắt, lần sau nút bật.",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 81,
+          "end_line": 94
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 77,
+          "end_line": 78
+        }
+      ]
+    },
+    {
+      "id": "enabled",
+      "lane": "button",
+      "col": 1,
+      "type": "backend",
+      "icon": "decision",
+      "label": "Nút đang bật?",
+      "sublabel": "click() đọc _enabled",
+      "detail": "Nút mới tạo mặc định bật. disable() tắt nút và enable() bật lại.",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 35,
+          "end_line": 39
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 22,
+          "end_line": 27
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 29,
+          "end_line": 33
+        }
+      ]
+    },
+    {
+      "id": "skip",
+      "lane": "button",
+      "col": 2,
+      "type": "backend",
+      "icon": "stop",
+      "label": "Trả về False",
+      "sublabel": "Giữ 800 × 600 px",
+      "detail": "Nút tắt nên click() bỏ qua hàm xử lý. Cửa sổ giữ nguyên kích thước.",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 35,
+          "end_line": 37
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 30,
+          "end_line": 33
+        }
+      ]
+    },
+    {
+      "id": "enlarge",
+      "lane": "action",
+      "col": 1,
+      "type": "backend",
+      "icon": "tool",
+      "label": "Chạy enlarge()",
+      "sublabel": "Rộng +200 · Cao +100 px",
+      "detail": "Hàm xử lý cộng vào kích thước hiện tại. Nút chỉ gọi hàm đã đăng ký một lần, không truyền đối số.",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 84,
+          "end_line": 85
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 38,
+          "end_line": 38
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 87,
+          "end_line": 87
+        }
+      ]
+    },
+    {
+      "id": "request",
+      "lane": "action",
+      "col": 2,
+      "type": "backend",
+      "icon": "sync",
+      "label": "Gọi resize()",
+      "sublabel": "Truyền hai số đo mới",
+      "detail": "Ở lần nhấn thứ hai, enlarge() yêu cầu kích thước 1000 × 700 px.",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 84,
+          "end_line": 85
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 24,
+          "end_line": 36
+        }
+      ]
+    },
+    {
+      "id": "direct",
+      "lane": "window",
+      "col": 0,
+      "type": "frontend",
+      "icon": "terminal",
+      "label": "Thử resize(900, 0)",
+      "sublabel": "Cửa sổ 640 × 480 px",
+      "detail": "Kiểm thử này gọi trực tiếp trên một cửa sổ khác, độc lập với hai lần nhấn nút trong demo.",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 45,
+          "end_line": 53
+        }
+      ]
+    },
+    {
+      "id": "valid",
+      "lane": "window",
+      "col": 2,
+      "type": "backend",
+      "icon": "filter",
+      "label": "Cả hai hợp lệ?",
+      "sublabel": "Mỗi chiều là int > 0",
+      "detail": "Kiểm tra lần lượt chiều rộng và chiều cao. Giá trị bool bị loại dù Python cho phép dùng bool như số nguyên.",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 61,
+          "end_line": 65
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 45,
+          "end_line": 53
+        }
+      ]
+    },
+    {
+      "id": "save",
+      "lane": "window",
+      "col": 3,
+      "type": "backend",
+      "icon": "edit",
+      "label": "Lưu cả hai chiều",
+      "sublabel": "1000 × 700 px trong demo",
+      "detail": "Chỉ sau khi kiểm tra xong, resize() mới gán chiều rộng và chiều cao mới.",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 61,
+          "end_line": 65
+        }
+      ]
+    },
+    {
+      "id": "done",
+      "lane": "button",
+      "col": 3,
+      "type": "backend",
+      "icon": "success",
+      "label": "Trả về True",
+      "sublabel": "Hàm xử lý đã chạy xong",
+      "detail": "click() trả về True khi hàm xử lý kết thúc bình thường. Trong demo, cửa sổ lúc này có kích thước 1000 × 700 px.",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 38,
+          "end_line": 39
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 34,
+          "end_line": 36
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 61,
+          "end_line": 65
+        }
+      ]
+    },
+    {
+      "id": "invalid",
+      "lane": "EX",
+      "col": 2,
+      "type": "security",
+      "icon": "failure",
+      "label": "Báo ValueError",
+      "sublabel": "Giữ cả hai chiều cũ",
+      "detail": "Với chiều cao bằng 0, chiều rộng 900 cũng không được lưu. Cửa sổ thử nghiệm vẫn là 640 × 480 px.",
+      "sources": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 61,
+          "end_line": 65
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 45,
+          "end_line": 53
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "press",
+      "to": "enabled",
+      "label": "click()",
+      "role": "main",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 89,
+          "end_line": 93
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 35,
+          "end_line": 36
+        }
+      ],
+      "variant": "emphasis",
+      "id": "edge-92e5d1ed2b931905ac51"
+    },
+    {
+      "from": "enabled",
+      "to": "skip",
+      "label": "Tắt",
+      "role": "branch",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 35,
+          "end_line": 37
+        }
+      ],
+      "variant": "default",
+      "id": "edge-4bf7b0b8747083eda49a"
+    },
+    {
+      "from": "enabled",
+      "to": "enlarge",
+      "label": "Bật",
+      "role": "main",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 35,
+          "end_line": 39
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 84,
+          "end_line": 87
+        }
+      ],
+      "variant": "emphasis",
+      "id": "edge-3cdff795998f6545d240"
+    },
+    {
+      "from": "enlarge",
+      "to": "request",
+      "label": "Tính số đo",
+      "role": "main",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 84,
+          "end_line": 85
+        }
+      ],
+      "variant": "emphasis",
+      "id": "edge-5712d5eddbb54c87d784"
+    },
+    {
+      "from": "request",
+      "to": "valid",
+      "label": "Kiểm tra",
+      "role": "main",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 84,
+          "end_line": 85
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 61,
+          "end_line": 65
+        }
+      ],
+      "variant": "emphasis",
+      "id": "edge-de1eb1da23804ce77311"
+    },
+    {
+      "from": "direct",
+      "to": "valid",
+      "label": "Gọi trực tiếp",
+      "role": "branch",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 45,
+          "end_line": 53
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 61,
+          "end_line": 65
+        }
+      ],
+      "variant": "default",
+      "id": "edge-15bcfd26bca0c3ce9af6"
+    },
+    {
+      "from": "valid",
+      "to": "save",
+      "label": "Cả hai đạt",
+      "role": "main",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 61,
+          "end_line": 65
+        }
+      ],
+      "variant": "emphasis",
+      "id": "edge-15c20b0f666ba1b749f7"
+    },
+    {
+      "from": "valid",
+      "to": "invalid",
+      "label": "Có chiều sai",
+      "role": "error",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 61,
+          "end_line": 64
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/test_widget_ui.py",
+          "line": 45,
+          "end_line": 53
+        }
+      ],
+      "variant": "security",
+      "id": "edge-799975ceab959bd98d5d"
+    },
+    {
+      "from": "save",
+      "to": "done",
+      "label": "enlarge() xong",
+      "role": "main",
+      "citations": [
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 61,
+          "end_line": 65
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 84,
+          "end_line": 85
+        },
+        {
+          "path": "Month1_OOP basic/Week3/project/widgetUI/widget_ui.py",
+          "line": 38,
+          "end_line": 39
+        }
+      ],
+      "variant": "emphasis",
+      "id": "edge-4de3e7ce3b3c5e689d57"
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Hai lần nhấn trong demo",
+      "items": [
+        "Lần 1 · disable() → False → 800 × 600 px.",
+        "Lần 2 · enable() → True → 1000 × 700 px."
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Nếu hàm xử lý báo lỗi",
+      "items": [
+        "click() chuyển ngoại lệ cho nơi gọi. Chỉ khi nút tắt, click() mới trả về False."
+      ]
+    },
+    {
+      "dot": "rose",
+      "title": "Kiểm thử riêng",
+      "items": [
+        "resize(900, 0) gây ValueError. Cửa sổ vẫn là 640 × 480 px vì cả hai chiều phải hợp lệ trước khi lưu."
+      ]
+    }
+  ],
+  "schema_version": 2,
+  "diagram_type": "workflow"
+}
